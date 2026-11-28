@@ -24,7 +24,6 @@ Instead of manually programming behavior, PILA uses **supervised learning** to m
   <img alt="final result" src="https://github.com/tryfonaskam/pila/blob/main/gifs/final.gif">
 </div>
 
----
 
 ## What Is PILA?
 
@@ -464,8 +463,17 @@ If you found this project useful, or if you're excited about the future of AI ag
 
 Your stars help other developers find the project and motivate me to keep adding new features and optimizations.
 
+## Star History
 
----
+<a href="https://www.star-history.com/?repos=tryfonaskam%2Fpila&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tryfonaskam/pila&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tryfonaskam/pila&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=tryfonaskam/pila&type=date&legend=top-left" />
+ </picture>
+</a>
+
+
 
 ## Credits
 
