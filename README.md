@@ -40,7 +40,7 @@ This approach eliminates hand-written logic and relies entirely on **learning by
 ## How It Works
 
 ### Data Collection
-- Gameplay is recorded as **observations (inputs)** and **actions(input and output)**
+- Gameplay is recorded as **observations (inputs)** and **actions (input and output)**
   
 - Outputs represent player controls:
   - Steering
@@ -54,7 +54,7 @@ This approach eliminates hand-written logic and relies entirely on **learning by
 - The model minimizes loss between:
   - Predicted actions
   - Recorded player actions
-- Trained models are saved as **checkpoints(every 2 epochs) or complete save** for later use
+- Trained models are saved as **checkpoints (every 2 epochs) or complete save** for later use
 ##
 
 ### Inference / Playing
@@ -114,7 +114,7 @@ press ***F1*** to start capturing. then play the game and press ***F10*** to sto
 
 > NOTE 2. you can just press ***F1*** to start capturing again
 
-***the keys that are geting captured are just  ```Shift```, ```Ctrl```, ```w```, ```a```, ```s```, ```d```, ```q```, ```e``` and ```mouse movment```***
+***the keys that are getting captured are just  ```Shift```, ```Ctrl```, ```w```, ```a```, ```s```, ```d```, ```q```, ```e``` and ```mouse movement```***
 
 >[!TIP]
 > increase the FPS for better capturing
@@ -152,11 +152,11 @@ ATTN_SCALE = 0.1              # sensitivity
 
 >NOTE: a nonzero frame is a frame that has a value of 0 inside the actions.csv
 
->```BASE_WEIGHT```minimum importance of every frame. if a frame is 0 It still contributes 40% of a normal loss
+>```BASE_WEIGHT``` minimum importance of every frame. if a frame is 0 It still contributes 40% of a normal loss
 
->```DYNAMIC_WEIGHT```Extra weight added when something happens. The more action → the more weight (up to a limit).
+>```DYNAMIC_WEIGHT``` Extra weight added when something happens. The more action → the more weight (up to a limit).
 
->```ATTN_SCALE = 0.1```ATTN_SCALE = 0.1. Controls how fast attention grows
+>```ATTN_SCALE = 0.1``` Controls how fast attention grows
 
 ---
 
@@ -212,7 +212,7 @@ one big list of advantages is the User-Friendly and Robust Workflow
 
 ***2. End-to-End Imitation Learning: the project provides a complete, self-contained pipeline for building a game-playing AI. It handles everything from data collection and training to real-time inference, making it a comprehensive solution.***
 
-***3. Learns by Example, Not by Rules: PILA learns directly from observing human gameplay. This "show, don't tell" approach is powerful because it requires no hard-coded logic or manual programming of behaviors, allowing it to  learn complex and nuanced driving styles.***
+***3. Learns by Example, Not by Rules: PILA learns directly from observing human gameplay. This "show, don't tell" approach is powerful because it requires no hard-coded logic or manual programming of behaviors, allowing it to learn complex and nuanced driving styles.***
 
 ***4. Real-Time Performance: The agent operates in real-time, using efficient screen capturing (dxcam) and a streamlined model to react to live gameplay without significant lag.***
 
@@ -222,7 +222,7 @@ one big list of advantages is the User-Friendly and Robust Workflow
 
 **if you would like to have more/less inputs and outputs you can do that**
 ## loop_datamaker
-**setp 1. add/remove keys inside loop_datamaker.py**
+**step 1. add/remove keys inside loop_datamaker.py**
 
 ```bash
 # Control keys
@@ -308,7 +308,7 @@ class ControlNet(nn.Module):
             nn.ReLU(),
             nn.AdaptiveAvgPool2d((1, 1))
         )
-        self.fc = nn.Linear(128, 9) #the last numbere is the number of outputs
+        self.fc = nn.Linear(128, 9) #the last number is the number of outputs
 ```
 
 ## play
@@ -330,7 +330,7 @@ class ControlNet(nn.Module):
         )
         self.fc = nn.Linear(128, 9)
 ```
-**step 2. update this code with you new inputs/outputs**
+**step 2. update this code with your new inputs/outputs**
 ```bash
 w_s, a_d, q_e, space, shift_ctrl, mouse_dx, mouse_dy, left_click, right_click = out
 ```
@@ -439,7 +439,7 @@ PILA is an open-source project, and contributions of all sizes are welcome! Whet
 
 ### 🚀 Getting Started
 1. **Fork** the repository.
-2. **Create a branch** for your feature or fix`).
+2. **Create a branch** for your feature or fix.
 3. **Commit** your changes with clear messages.
 4. **Push** to the branch and open a **Pull Request**.
 
@@ -483,5 +483,5 @@ Designed and implemented the full imitation learning pipeline, including data ca
 **[sahusaurya](https://github.com/sahusaurya)** - Project ideation and environment contribution.  
 Helped shape the initial project direction, identifying PolyTrack as an appropriate environment for imitation learning, and contributing a custom-designed test track used for evaluation.
 
-**[polytrack](https://kodub.itch.io/polytrack)** - the game used for training the model, and play the model
+**[polytrack](https://kodub.itch.io/polytrack)** - the game used for training the model, and playing the model
 
